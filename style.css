@@ -1,0 +1,11 @@
+body { margin: 0; font: 16px/1.6 system-ui, "Segoe UI", sans-serif; color: #1f1f23; background: #fafafa; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 1.8rem; margin-bottom: .5rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: #3b4fd8; }
+code { background: #ececf0; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e6e6ea; background: #1b1b1f; }
+  a { color: #9aa6ff; }
+  code { background: #2c2c33; }
+}
